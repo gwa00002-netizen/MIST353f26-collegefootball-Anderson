@@ -14,7 +14,7 @@ Create or Alter Procedure procGetAllTeamsInAConference
 )
 as
 begin
-    SELECT T.UniversityName, T.TeamName, S.StadiumCity, S.StadiumState, C.ConferenceName
+    SELECT T.TeamID, T.UniversityName, T.TeamName, S.StadiumCity, S.StadiumState, C.ConferenceName
     FROM Conference C
     JOIN Team T ON C.ConferenceID = T.ConferenceID
     JOIN Stadium S ON T.StadiumID = S.StadiumID
