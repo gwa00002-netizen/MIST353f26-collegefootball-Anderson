@@ -224,3 +224,9 @@ __marimo__/
 
 # Project virtual environment
 API/mist353_anderson_venv/
+
+# Course-specified ignores
+UI/UISkills/
+Data/PopulatingTables/
+Data/Populating\ Tables/
+.env
