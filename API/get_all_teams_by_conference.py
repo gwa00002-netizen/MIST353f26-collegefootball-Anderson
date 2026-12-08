@@ -16,15 +16,19 @@ def get_all_teams_by_conference(conference: str):
     conn.close()
     return teams
 
-teams = get_all_teams_by_conference("Big 12")
+if __name__ == "__main__":
+    teams = get_all_teams_by_conference("Big 12")
 
-#convert the list of teams to a list of dicionaries
-teams_list = []
-for each_team in teams:
-    teams_list.append({
-        "UniversityName": each_team["UniversityName"],
-        "TeamName": each_team["TeamName"],
-        "Conference": each_team["ConferenceName"],
-    })
+    #convert the list of teams to a list of dicionaries
+    teams_list = []
+    for each_team in teams:
+        teams_list.append({
+            "UniversityName": each_team["UniversityName"],
+            "TeamName": each_team["TeamName"],
+            "Conference": each_team["ConferenceName"],
+        })
 
-print(teams_list)
+    print(teams_list)
+
+
+   
